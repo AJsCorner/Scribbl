@@ -1,0 +1,18 @@
+Last Updated: December 21, 2026
+Privacy Policy
+What is stored
+• Your Discord user ID
+• Note pages, note text, sticky notes, and checked or pinned status
+• Customization settings, including titles, colors, footers and image links
+• For channel boards: the channel ID, the notes and each author’s user ID
+• Reminder text and time
+• Text of messages you choose to save with Save to notes, including messages written by others
+The bot does not read your chat messages on its own. It receives a message’s text only when someone uses Save to notes on it. If the save is not finished, that text is held temporarily in memory for up to 15 minutes.
+How it is used
+This data is used only to run the bot’s features, such as showing, searching, exporting and reminding. It is not sold, used for advertising or used to train AI models.
+Storage and access
+Data is saved in a file on the server that hosts the bot. It is not encrypted by the bot, and the person running the host can access it. Personal pages, stickies, search results and exports are shown only to you. Channel boards and pages you post with Share are visible to others who can see that message. Reminders are sent by DM. Discord handles your data under its own privacy policy.
+Keeping and deleting
+Notes and settings are kept until deleted or the bot is shut down. Reminders are removed when they come due. Use /note remove to delete a page, the Remove button to delete a note, and Delete in /sticky view to delete a sticky. On channel boards you can remove your own notes. Deleting data does not remove copies already posted or exported. You can ask the owner to delete your data, cancel a reminder or send you a copy.
+Contact
+Questions or requests: [your Discord username or support server invite]
